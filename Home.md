@@ -7,6 +7,6 @@ For any other documentation or need help, you can refer to:
 
 ### For Developper/Modpacks Creators
 * [Useful Tags](https://github.com/Lucreeper74/Create-Metallurgy/wiki/Useful-Tags)
-* [KubeJS Integration]()
+* [KubeJS Integration](https://github.com/Lucreeper74/Create-Metallurgy/wiki/KubeJS-Integration)
 
 *This wiki page is in WIP, it may change!*
