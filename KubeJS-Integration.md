@@ -14,8 +14,8 @@ Heat Conditions / Processing Duration are optional. Custom heat condition work w
 
 ### Grinding
 > ```js
->     //Griding -> Stick into Diamond. No heat condition!
->     event.recipes.createmetallurgy.griding('dead_bush', 'coal_block')
+>     //Grinding -> Dead Bush into Coal Block. No heat condition!
+>     event.recipes.createmetallurgy.grinding('dead_bush', 'coal_block')
 > ```
 
 ### Melting
