@@ -6,7 +6,7 @@ For any other documentation or need help, you can refer to:
 * The **In-Game Ponder System** from the Create mod, small 3D scenes with explanations about some blocks/items.
 
 ### For Developper/Modpacks Creators
-* [Useful Tags]()
+* [Useful Tags](https://github.com/Lucreeper74/Create-Metallurgy/wiki/Useful-Tags)
 * [KubeJS Integration]()
 
 *This wiki page is in WIP, it may change!*
