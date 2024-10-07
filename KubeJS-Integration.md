@@ -1,4 +1,4 @@
-Create Metallurgy has natively [KubeJS](https://modrinth.com/mod/kubejs) integration useful for packdevs.
+Create Metallurgy natively has [KubeJS](https://modrinth.com/mod/kubejs) integration useful for packdevs.
 For the syntax of Outputs/Inputs, please refer to the [KubeJS Wiki Page](https://wiki.latvian.dev/books/kubejs)
 
 # Custom Recipes
