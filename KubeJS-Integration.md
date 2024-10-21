@@ -21,7 +21,7 @@ Heat Conditions / Processing Duration are optional. Custom heat condition work w
 ### Melting
 > ```js
 >     //Melting -> Diamond into 200mb Molten Gold in 90 ticks with Heated condition.
->     event.recipes.createmetallurgy.melting('diamond', Fluid.of('createmetallurgy:molten_gold', 200), 90, 'heated')
+>     event.recipes.createmetallurgy.melting(Fluid.of('createmetallurgy:molten_gold', 200), 'diamond', 90, 'heated')
 > ```
 
 ### Casting
