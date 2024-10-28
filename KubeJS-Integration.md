@@ -26,9 +26,9 @@ Heat Conditions / Processing Duration are optional. Custom heat condition work w
 
 ### Casting
 > ```js
->     //Casting in Table -> Diamond from 200mb Molten Gold and Stick as Mold in 90 ticks.
->     event.recipes.createmetallurgy.casting_in_table('diamond', [Fluid.of('createmetallurgy:molten_gold', 200), 'stick'], 90)
+>     //Casting in Table -> Diamond from 200mb Molten Gold and Stick as Mold in 90 ticks, mold is consumed.
+>     event.recipes.createmetallurgy.casting_in_table('diamond', [Fluid.of('createmetallurgy:molten_gold', 200), 'stick'], 90, true)
 >     
->     //Casting in Basin -> Diamond Block from 900mb Molten Gold without mold in 120 ticks.
+>     //Casting in Basin -> Diamond Block from 900mb Molten Gold without mold in 120 ticks, mold not consumed.
 >     event.recipes.createmetallurgy.casting_in_basin('diamond_block', Fluid.of('createmetallurgy:molten_gold', 900), 120)
 > ```
