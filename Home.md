@@ -5,7 +5,16 @@ For any other documentation or need help, you can refer to:
 * The **JEI** mod (*[Modrinth](https://modrinth.com/mod/jei)*) to see recipes in-game and informations abouts items / mechanics.
 * The **In-Game Ponder System** from the Create mod, small 3D scenes with explanations about some blocks/items.
 
-### For Developpers/Modpack Creators
+# For Users
+### Supported Game/Create version
+| Minecraft Version | Create Version | Status            |
+| :---------------- | :------------- | :---------------- |
+| 1.21.1            |   0.6.X        | Planned           |
+| 1.20.1            |   0.6.X        | In developement   |
+| 1.19.2            |   0.5.1        | Discontinued      |
+
+
+# For Developpers/Modpack Creators
 * [Useful Tags](https://github.com/Lucreeper74/Create-Metallurgy/wiki/Useful-Tags)
 * [KubeJS Integration](https://github.com/Lucreeper74/Create-Metallurgy/wiki/KubeJS-Integration)
 
