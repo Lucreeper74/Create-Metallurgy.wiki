@@ -9,7 +9,7 @@ For any other documentation or need help, you can refer to:
 ### Supported Game/Create version
 | Minecraft Version | Create Version | Status                     |
 | :---------------- | :------------- | :--------------------------|
-| 1.21.1            |   0.6.X        | Planned                    |
+| 1.21.1            |   0.6.X        | In Progress                |
 | 1.20.1            |   0.6.X        | Available (since v0.0.7-C6)|
 | 1.19.2            |   0.5.1        | Discontinued               |
 
