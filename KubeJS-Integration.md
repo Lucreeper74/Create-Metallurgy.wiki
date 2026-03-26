@@ -4,7 +4,7 @@ For the syntax of Outputs/Inputs, please refer to the [KubeJS Wiki Page](https:/
 # Custom Recipes
 In the **Server scripts** Javascript files!
 
-Heat Conditions / Processing Duration are optional. Custom heat condition work with those from [Create Heat JS](https://www.curseforge.com/minecraft/mc-mods/create-heat-js) or from others Create mod addons.
+Compatible with [Create Heat JS](https://www.curseforge.com/minecraft/mc-mods/create-heat-js).
 
 ### Alloying
 > ```js
