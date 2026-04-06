@@ -1,7 +1,7 @@
 Welcome to the **Create-Metallurgy** wiki! Here you can find most of the Documentation around this addon and what is related to it!
 
 For any other documentation or need help, you can refer to:
-* **Create Metallurgy** [Discord](https://discord.gg/KGQr5a2qc9) -> Ask questions, follow the progress, report issues or suggest enhancements
+* **Create Metallurgy** [Discord](https://discord.gg/KGQr5a2qc9) -> Ask questions, follow the progress or suggest enhancements
 * The **JEI** mod (*[Modrinth](https://modrinth.com/mod/jei)*) to see recipes in-game and informations abouts items / mechanics.
 * The **In-Game Ponder System** from the Create mod, small 3D scenes with explanations about some blocks/items.
 
