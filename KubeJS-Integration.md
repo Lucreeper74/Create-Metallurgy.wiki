@@ -1,3 +1,5 @@
+# :warning: OUTDATED AND WIP :warning: 
+
 Create Metallurgy offer an integration with [KubeJS](https://modrinth.com/mod/kubejs) **natively** which is very useful for packdevs.
 
 A minimum knowledge of KubeJS and JavaScript is needed, please refer to the [KubeJS Wiki Page](https://wiki.latvian.dev/books/kubejs)
